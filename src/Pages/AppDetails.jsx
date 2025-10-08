@@ -4,6 +4,8 @@ import useAppsData from "../Hooks/useAppsData";
 import downloadImg from "../assets/icon-downloads.png"
 import reviewsImg from "../assets/icon-review.png"
 import ratingsImg from "../assets/icon-ratings.png"
+import { Bar, BarChart, CartesianGrid, Legend, Tooltip, XAxis, YAxis } from "recharts";
+
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -12,7 +14,7 @@ const AppDetails = () => {
   const app = apps.find((a) => a.id === Number(id));
 //   console.log(app);
 
-  const { image, title, companyName,size, downloads, ratingAvg, reviews } = app || {};
+  const { image, title, companyName,size, downloads, ratingAvg, reviews,ratings,description } = app || {};
 
   const haldleInstallApp = ()=>{
     const existingList = JSON.parse(localStorage.getItem('install'))
@@ -30,7 +32,9 @@ const AppDetails = () => {
   }
 
   return (
-    <div className="shadow-sm">
+    <div>
+      <div>
+        <div className="shadow-sm">
         <div className="flex gap-10 items-center container mx-auto my-6 p-5">
       <div className="shadow-md p-3">
         <img className="h-80" src={image} alt="App" />
@@ -61,6 +65,27 @@ const AppDetails = () => {
         <button onClick={haldleInstallApp} className="btn bg-green-500 text-white mt-5">Install Now ({size}MB)</button>
       </div>
     </div>
+    </div>
+      </div>
+      {/* Rating Chart */}
+      <div className="container mx-auto space-y-3">
+  <h2 className="text-2xl font-semibold mb-4">Ratings</h2>
+  <div className="flex items-center h-80">
+    <BarChart width={500} height={300} data={ratings}>
+      <CartesianGrid strokeDasharray="3 3" />
+      <XAxis dataKey="name" />
+      <YAxis />
+      <Tooltip />
+      <Legend />
+      <Bar dataKey="count" fill="#8884d8" />
+    </BarChart>
+  </div>
+  <div className="mb-10">
+    <h2 className="text-2xl font-semibold mb-4">Description</h2>
+    <p>{description}</p>
+  </div>
+
+</div>
     </div>
   );
 };
