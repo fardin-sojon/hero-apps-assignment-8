@@ -4,6 +4,19 @@ const Installation = () => {
     return (
         <div>
             <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
+            <h3>Installation</h3>
         </div>
     );
 };
