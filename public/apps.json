@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co.com/HpqqBrMT/google-keep-icon.png",
+    "title": "Google Keep",
+    "companyName": "Google LLC",
+    "description": "Save your notes, lists, and reminders easily.",
+    "size": 25,
+    "reviews": 66,
+    "ratingAvg": 4.7,
+    "downloads": 4,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1820 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co.com/RW9rQ7M/grammarly.png",
+    "title": "Grammarly",
+    "companyName": "Grammarly, Inc.",
+    "description": "Check grammar and spelling in real-time.",
+    "size": 20,
+    "reviews": 72,
+    "ratingAvg": 4.6,
+    "downloads": 3,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 2150 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co.com/jk2LsB6r/honey.png",
+    "title": "Honey",
+    "companyName": "PayPal, Inc.",
+    "description": "Find the best coupons and deals while shopping online.",
+    "size": 22,
+    "reviews": 58,
+    "ratingAvg": 4.4,
+    "downloads": 2,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 1230 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co.com/qF17VfFt/adblock-plus.png",
+    "title": "Adblock Plus",
+    "companyName": "Eyeo GmbH",
+    "description": "Block annoying ads and pop-ups on any website.",
+    "size": 28,
+    "reviews": 80,
+    "ratingAvg": 4.5,
+    "downloads": 5,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1800 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co.com/nM2BbJP6/todoist-icon.png",
+    "title": "Todoist",
+    "companyName": "Doist",
+    "description": "Organize your tasks and projects effectively.",
+    "size": 18,
+    "reviews": 45,
+    "ratingAvg": 4.6,
+    "downloads": 3,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 1070 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co.com/Z1tPYXfx/lastpass.png",
+    "title": "LastPass",
+    "companyName": "LogMeIn, Inc.",
+    "description": "Securely save and manage your passwords.",
+    "size": 24,
+    "reviews": 50,
+    "ratingAvg": 4.3,
+    "downloads": 3,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1250 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co.com/05jrpx6/dark-reader.png",
+    "title": "Dark Reader",
+    "companyName": "Alexander Shutau",
+    "description": "Enable dark mode on all websites to protect your eyes.",
+    "size": 15,
+    "reviews": 40,
+    "ratingAvg": 4.8,
+    "downloads": 2,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 1230 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co.com/Kcf4j52v/momentum-logo-icon.jpg",
+    "title": "Momentum",
+    "companyName": "Momentum App",
+    "description": "Personal dashboard featuring daily inspiration and to-do list.",
+    "size": 12,
+    "reviews": 35,
+    "ratingAvg": 4.5,
+    "downloads": 1,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 815 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co.com/606dNML2/bitwarden.png",
+    "title": "Bitwarden",
+    "companyName": "8bit Solutions LLC",
+    "description": "Free and open-source password manager.",
+    "size": 22,
+    "reviews": 60,
+    "ratingAvg": 4.7,
+    "downloads": 2,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 60 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 1300 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co.com/Psr4jN1S/pocket-icon.png",
+    "title": "Pocket",
+    "companyName": "Mozilla",
+    "description": "Save articles and videos to view later offline.",
+    "size": 18,
+    "reviews": 55,
+    "ratingAvg": 4.4,
+    "downloads": 1,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 70 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 930 }
+    ]
+  },
+  {
+    "id": 11,
+    "image": "https://i.ibb.co.com/NfJZ4bJ/loom.webp",
+    "title": "Loom",
+    "companyName": "Loom, Inc.",
+    "description": "Quickly record and share video messages.",
+    "size": 28,
+    "reviews": 38,
+    "ratingAvg": 4.3,
+    "downloads": 2,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 675 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://i.ibb.co.com/b5Z19dpc/translate-logo.webp",
+    "title": "Google Translate",
+    "companyName": "Google LLC",
+    "description": "Translate text, websites, and documents instantly.",
+    "size": 20,
+    "reviews": 68,
+    "ratingAvg": 4.6,
+    "downloads": 4,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1480 }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://i.ibb.co.com/pvMmDhMJ/evernote-web-clippper.webp",
+    "title": "Evernote Web Clipper",
+    "companyName": "Evernote Corporation",
+    "description": "Clip webpages and save them to Evernote.",
+    "size": 15,
+    "reviews": 42,
+    "ratingAvg": 4.4,
+    "downloads": 1,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 55 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 570 }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://i.ibb.co.com/hFbxTf0m/the-great-suspender-logo.webp",
+    "title": "The Great Suspender",
+    "companyName": "Robin H.",
+    "description": "Suspend unused tabs to save memory and speed up Chrome.",
+    "size": 12,
+    "reviews": 50,
+    "ratingAvg": 4.2,
+    "downloads": 2,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 615 }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://i.ibb.co.com/q3TTgk6L/clickup.png",
+    "title": "ClickUp",
+    "companyName": "Mango Technologies, Inc.",
+    "description": "All-in-one productivity platform for teams and individuals.",
+    "size": 24,
+    "reviews": 46,
+    "ratingAvg": 4.5,
+    "downloads": 3,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 745 }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://i.ibb.co.com/Dg4cdLnC/todo-cloud.png",
+    "title": "TodoCloud",
+    "companyName": "Appigo",
+    "description": "Sync tasks and manage your projects seamlessly.",
+    "size": 18,
+    "reviews": 39,
+    "ratingAvg": 4.3,
+    "downloads": 2,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 70 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 500 }
+    ]
+  }
+]
