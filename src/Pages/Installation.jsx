@@ -16,7 +16,7 @@ const Installation = () => {
             <div className='container mx-auto px-3'>
             <div className='text-center'>
                 <h3 className='text-3xl font-bold pt-8'>Your Installed Apps</h3>
-            <p>Explore All Trending Apps on the Market developed by us</p>
+            <p>Explore All Trending Apps on the Market developed by uss</p>
             </div>
 
             <div className='flex justify-between items-center'>
