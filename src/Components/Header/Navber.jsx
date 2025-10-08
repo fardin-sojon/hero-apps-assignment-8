@@ -1,11 +1,11 @@
 import React from "react";
 import logoImage from "../../assets/logo.png";
 import githubPNG from "../../assets/github.png";
-import { NavLink } from "react-router";
+import { Link, NavLink } from "react-router";
 
 const Navber = () => {
   return (
-    <div className="bg-base-100 shadow-sm">
+    <div className="bg-white shadow-sm">
       <div className="navbar container mx-auto">
         <div className="navbar-start">
           <div className="dropdown">
@@ -41,9 +41,9 @@ const Navber = () => {
               </li>
             </ul>
           </div>
-          <a className=" text-2xl font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
+          <Link to="/home" className=" text-2xl font-bold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
             <img className="h-10 inline" src={logoImage} alt="" /> HERO.IO
-          </a>
+          </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">

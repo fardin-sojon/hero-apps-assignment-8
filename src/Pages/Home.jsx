@@ -1,64 +1,31 @@
 import React from "react";
-import playStoreIcon from "../assets/playstore.png";
-import appStoreIcon from "../assets/appstore.png";
-import HeroPNG from "../assets/hero.png";
+import Banner from "../Components/Banner";
+import useAppsData from "../Hooks/useAppsData";
+import Cards from "../Components/Cards";
+import { Link } from "react-router";
 
 const Home = () => {
-  return (
-    <div>
-      <div className="flex flex-col justify-center items-center space-y-5">
-        <div className="text-center md:w-1/2 p-2 mx-auto">
-          <h3 className="text-4xl font-bold mt-5 mb-2">
-            We Build <br />{" "}
-            <span className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
-              Productive
-            </span>{" "}
-            Apps
-          </h3>
-          <p>
-            At HERO.IO, we craft innovative apps designed to make everyday life
-            simpler, smarter, and more exciting.Our goal is to turn your ideas
-            into digital experiences that truly make an impact.
-          </p>
-        </div>
-        <div className="flex gap-3">
-          <a
-            href="https://play.google.com/store/apps?hl=en"
-            target="_blank"
-            className="btn bg-white"
-          >
-            <img src={playStoreIcon} alt="" /> Google Play
-          </a>
-          <a
-            href="https://www.apple.com/app-store/"
-            target="_blank"
-            className="btn bg-white"
-          >
-            <img src={appStoreIcon} alt="" /> App Store
-          </a>
-        </div>
-        <img className="p-2" src={HeroPNG} alt="" />
-      </div>
+  const { apps, loading, errer } = useAppsData();
+  // console.log(apps);
 
-      {/* Trusted by Million, Built For You */}
-      <div className=" bg-gradient-to-r from-[#632EE3] to-[#9F62F2] h-full text-center text-white space-y-4 p-10 mt-[-8px]">
-        <h2 className="text-3xl font-bold">Trusted by Million, Built For You</h2>
-        <div className="flex flex-col md:flex-row gap-10 justify-center items-center">
-          <div>
-            <p>Total Downloads</p>
-            <h3 className="text-5xl font-bold">29.6M</h3>
-            <p>21% more than last month</p>
-          </div>
-          <div>
-            <p>Total Downloads</p>
-            <h3 className="text-5xl font-bold">29.6M</h3>
-            <p>21% more than last month</p>
-          </div>
-          <div>
-            <p>Total Downloads</p>
-            <h3 className="text-5xl font-bold">29.6M</h3>
-            <p>21% more than last month</p>
-          </div>
+  const featuredApps = apps.slice(0, 8)
+
+  return (
+    <div className="bg-gray-100">
+      <Banner></Banner>
+
+      <div className=" container mx-auto bg-gray-100">
+        <div className="text-center mb-5 ">
+          <h2 className="text-3xl font-bold mb-1 pt-10">Trending Apps</h2>
+          <p>Explore All Trending Apps on the Market developed by us</p>
+        </div>
+        <div className=" grid md:grid-cols-2 lg:grid-cols-3 gap-5 xl:grid-cols-4 px-3">
+          {
+          featuredApps.map((app) => <Cards app={app} key={app.id}></Cards>)
+          }
+        </div>
+        <div className="flex justify-center items-center mt-5 pb-5">
+          <Link to="/apps" className="text-center btn text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">Show All</Link>
         </div>
       </div>
     </div>
