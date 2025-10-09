@@ -77,7 +77,7 @@ const Apps = () => {
       {/* search result */}
       <div className="container mx-auto px-3 py-5">
         {searchLoading ? (
-          <LoadingSpinner count={8} />
+          <LoadingSpinner count={filteredApps.length} />
         ) : filteredApps.length === 0 ? (
           <NotFound />
         ) : (
