@@ -1,9 +1,14 @@
 import React, { useEffect, useState } from "react";
 import downloadImg from "../assets/icon-downloads.png";
 import ratingsImg from "../assets/icon-ratings.png";
+import { ToastContainer, toast } from 'react-toastify';
+import useAppsData from "../Hooks/useAppsData";
+import Loading2 from "../Loading/Loading2";
 
 const Installation = () => {
   const [installApp, setInstallApp] = useState([]);
+  const { apps,loading} = useAppsData();
+  console.log(apps);
 
   const [sortOrder, setSortOrder] = useState("none");
 
@@ -14,19 +19,22 @@ const Installation = () => {
 
   const sortedItem = (() => {
     if (sortOrder === "size-asc") {
-      return [...installApp].sort((a, b) => a.size - b.size);
+      return [...installApp].sort((a, b) => a.downloads - b.downloads);
     } else if (sortOrder === "size-desc") {
-      return [...installApp].sort((a, b) => b.size - a.size);
+      return [...installApp].sort((a, b) => b.downloads - a.downloads);
     } else {
       return installApp;
     }
   })();
 
   const handleRemove =(id)=>{
-    const existingList = JSON.parse(localStorage.getItem('install')) || [];
+    const existingList = JSON.parse(localStorage.getItem('install')) || []
 
     let updatedAppList = existingList.filter(unstall=> unstall.id !== id)
 
+    if(updatedAppList){
+      toast(`Unstalled successfully!`)
+    }
     setInstallApp(updatedAppList)
 
     
@@ -34,8 +42,11 @@ const Installation = () => {
   }
 
   return (
-    <div className="bg-gray-100 min-h-svh">
-      <div className="container mx-auto px-3">
+    <div className="">
+      {
+        loading? <Loading2></Loading2> : 
+        <div className="bg-gray-100 min-h-157 pb-5">
+          <div className="container mx-auto px-3">
         <div className="text-center">
           <h3 className="text-3xl font-bold pt-8">Your Installed Apps</h3>
           <p>Explore All Trending Apps on the Market developed by uss</p>
@@ -93,6 +104,11 @@ const Installation = () => {
           ))}
         </div>
       </div>
+        </div>
+      }
+      <ToastContainer 
+      position="top-center"
+      />
     </div>
   );
 };

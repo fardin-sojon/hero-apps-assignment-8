@@ -8,8 +8,8 @@ const AllCard = ({app}) => {
     const {id, image, title,ratingAvg, downloads} = app
 
     return (
-        <div>
-            <Link to={`/apps/${id}`} className="bg-white p-5 space-y-2 rounded-md hover:scale-105  transition ease-in-out">
+        <Link to={`/apps/${id}`}>
+            <div className="bg-white p-5 space-y-2 rounded-md hover:scale-105  transition ease-in-out">
             <img
               className="h-50 w-full object-contain"
               src={image}
@@ -26,8 +26,8 @@ const AllCard = ({app}) => {
                 <span>{ratingAvg}</span>
               </div>
             </div>
-          </Link>
-        </div>
+          </div>
+        </Link>
     );
 };
 

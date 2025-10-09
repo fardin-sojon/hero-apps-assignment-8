@@ -5,13 +5,13 @@ import { Link } from "react-router";
 
 
 const Cards = ({app}) => {
-  console.log(app);
+  // console.log(app);
  
     const {id,image,title, downloads, ratingAvg} = app
 
   return (
-    <div>
-      <Link to={`/apps/${id}`} className="bg-white p-5 space-y-2 rounded-md hover:scale-105  transition ease-in-out">
+    <Link to={`/apps/${id}`}>
+      <div className="bg-white p-5 space-y-2 rounded-md hover:scale-105  transition ease-in-out">
         <img className="h-50 w-full object-contain" src={image} alt="" />
       <h2>{title}</h2>
       <div className="flex justify-between">
@@ -24,8 +24,8 @@ const Cards = ({app}) => {
             <span>{ratingAvg}</span>
         </div>
       </div>
-      </Link>
-    </div>
+      </div>
+    </Link>
   );
 };
 

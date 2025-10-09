@@ -1,8 +1,11 @@
 import React from "react";
 import notFoundImage from "../assets/App-Error.png";
-import { Link } from "react-router";
+import { useNavigate } from "react-router";
 
 const NotFound = () => {
+
+  const navigate = useNavigate();
+
   return (
     <div className="">
       <div className="text-center mt-10">
@@ -14,7 +17,7 @@ const NotFound = () => {
         </p>
       </div>
       <div className="flex justify-center items-center mt-5 pb-5">
-          <Link to="/apps" className="text-center btn text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">Go Back</Link>
+          <button onClick={()=> navigate(-1)} className="text-center btn text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">Go Back</button >
         </div>
     </div>
   );
