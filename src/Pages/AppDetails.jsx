@@ -121,6 +121,8 @@ const haldleInstallApp = () => {
   </div>
   <div className="mb-10 px-4">
     <h2 className="text-2xl font-semibold mb-4 ">Description</h2>
+    <p className="mb-5">{description}</p>
+    <p className="mb-5">{description}</p>
     <p>{description}</p>
   </div>
 
