@@ -8,7 +8,6 @@ ul li a.active{
   /* text-decoration: underline; */
   background: linear-gradient(to right, #632EE3, #9F62F2);
   background-clip: text;
-  color: transparent;
   border: 2px solid#9F62F2;
   border-radius: 10px;
 }

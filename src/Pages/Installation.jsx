@@ -51,7 +51,7 @@ const Installation = () => {
       {
         loading? <Loading2></Loading2> : 
         <div className="bg-gray-100 min-h-157 pb-5">
-          <div className="container mx-auto px-3">
+          <div className="container mx-auto px-3 mt-15">
         <div className="text-center">
           <h3 className="text-3xl font-bold pt-8">Your Installed Apps</h3>
           <p>Explore All Trending Apps on the Market developed by uss</p>

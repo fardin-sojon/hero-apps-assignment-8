@@ -9,7 +9,7 @@ const Banner = () => {
             <div>
       <div className="flex flex-col justify-center items-center space-y-5">
         <div className="text-center md:w-1/2 p-2 mx-auto">
-          <h3 className="text-4xl font-bold mt-5 mb-2">
+          <h3 className="text-4xl font-bold mt-5 mb-2 mt-22">
             We Build <br />{" "}
             <span className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
               Productive

@@ -2,6 +2,8 @@ import React from "react";
 import logoImage from "../../assets/logo.png";
 import githubPNG from "../../assets/github.png";
 import { Link, NavLink } from "react-router";
+import { FaAppStore, FaHome } from "react-icons/fa";
+import { MdInstallDesktop} from "react-icons/md";
 
 const Navber = () => {
   return (
@@ -32,13 +34,13 @@ const Navber = () => {
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
               <li>
-                <NavLink to="/home">Home</NavLink>
+                <NavLink to="/home"><FaHome/> Home</NavLink>
               </li>
               <li>
-                <NavLink to="/apps">Apps</NavLink>
+                <NavLink to="/apps"><FaAppStore /> Apps</NavLink>
               </li>
               <li>
-                <NavLink to="/installation">Installation</NavLink>
+                <NavLink to="/installation"><MdInstallDesktop /> Installation</NavLink>
               </li>
             </ul>
           </div>
@@ -49,13 +51,13 @@ const Navber = () => {
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">
             <li>
-              <NavLink to="/home">Home</NavLink>
+              <NavLink to="/home"><FaHome/> Home</NavLink>
             </li>
             <li>
-              <NavLink to="/apps">Apps</NavLink>
+              <NavLink to="/apps"><FaAppStore /> Apps</NavLink>
             </li>
             <li>
-              <NavLink to="/installation">Installation</NavLink>
+              <NavLink to="/installation"><MdInstallDesktop /> Installation</NavLink>
             </li>
           </ul>
         </div>

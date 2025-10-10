@@ -57,7 +57,7 @@ const haldleInstallApp = () => {
     <div>
       <div>
         <div className="shadow-sm">
-        <div className="flex flex-col md:flex-row gap-10 items-center container mx-auto my-6 p-5">
+        <div className="flex flex-col md:flex-row gap-10 items-center container mx-auto my-6 p-5 mt-20">
       <div className="shadow-md p-3">
         <img className="md:h-60" src={image} alt="App" />
       </div>

@@ -4,6 +4,9 @@ import githubImg from "../../assets/github.png"
 import facebookImg from "../../assets/fb.png"
 import xImg from "../../assets/x.png"
 import logoImg from "../../assets/logo.png"
+import { NavLink } from "react-router";
+import { FaAppStore, FaHome } from "react-icons/fa";
+import { MdInstallDesktop } from "react-icons/md";
 
 
 const Footer = () => {
@@ -15,6 +18,18 @@ const Footer = () => {
               <img className="h-7" src={logoImg} alt="" />
               <h3 className="text-white font-semibold mb-2">Hero.IO</h3>
             </div>
+
+            <ul className="text-white flex gap-2">
+              <li>
+                <NavLink className="p-1 hover:text-purple-500" to="/home"><FaHome className="inline"/> Home</NavLink>
+              </li>
+              <li>
+                <NavLink className="p-1 hover:text-purple-500" to="/apps"><FaAppStore className="inline" /> Apps</NavLink>
+              </li>
+              <li>
+                <NavLink className="p-1 hover:text-purple-500" to="/installation"><MdInstallDesktop className="inline" /> Installation</NavLink>
+              </li>
+            </ul>
 
             <div>
               <h4 className="text-gray-300 font-semibold mb-2">Social Links⬇️</h4>

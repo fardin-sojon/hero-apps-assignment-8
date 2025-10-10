@@ -8,7 +8,7 @@ const NotFound = () => {
 
   return (
     <div>
-      <div className="text-center mt-10">
+      <div className="text-center mt-30">
         <img className="inline mb-4" src={notFoundImage} alt="" />
         <h2 className="text-3xl font-bold">OPPS!! APP NOT FOUND</h2>
         <p>

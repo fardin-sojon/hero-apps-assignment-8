@@ -27,7 +27,7 @@ const Apps = () => {
 
       setFilteredApps(result);
       setSearchLoading(false);
-    }, 1000);
+    }, 500);
 
     return () => clearTimeout(timeout);
   }, [search, apps]);

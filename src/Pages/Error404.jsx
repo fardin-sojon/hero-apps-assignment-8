@@ -9,7 +9,7 @@ const Error404 = () => {
   return (
     <div>
       <div className="">
-        <div className="text-center mt-10">
+        <div className="text-center mt-30">
           <img className="inline mb-4" src={errerImg} alt="" />
           <h2 className="text-3xl font-bold">OPPS!! PAGE NOT FOUND</h2>
           <p>

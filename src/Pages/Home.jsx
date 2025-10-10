@@ -22,7 +22,7 @@ const Home = () => {
         <Banner></Banner>
 
       <div className=" container mx-auto bg-gray-100">
-        <div className="text-center mb-5 ">
+        <div className="text-center mb-5">
           <h2 className="text-3xl font-bold mb-1 pt-10">Trending Apps</h2>
           <p>Explore All Trending Apps on the Market developed by us</p>
         </div>
