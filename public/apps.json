@@ -2,6 +2,7 @@
   {
     "id": 1,
     "image": "https://i.postimg.cc/s2yb91Dr/programming-hero.jpg",
+    "imageAlt": "Programming Hero",
     "title": "Programming Hero",
     "companyName": "Programming Hero Ltd.",
     "description": "Programming Hero is an interactive learning app designed to make coding fun and easy. With its project-based lessons, quizzes, and gamified environment, users can learn Python, JavaScript, HTML, and more while building real projects. The app helps beginners and professionals alike sharpen their skills through engaging practice challenges and real-world tasks.",
@@ -20,6 +21,7 @@
   {
     "id": 2,
     "image": "https://i.postimg.cc/rF1BdSMM/vs-code.webp",
+    "imageAlt": "VS Code",
     "title": "VS Code",
     "companyName": "Microsoft Corporation",
     "description": "Visual Studio Code (VS Code) is a lightweight yet powerful code editor loved by millions of developers worldwide. It supports multiple programming languages, intelligent code completion, Git integration, debugging tools, and a vast extension library. With a sleek interface and customizable themes, VS Code empowers developers to write, edit, and collaborate efficiently on any platform.",
@@ -38,6 +40,7 @@
   {
     "id": 3,
     "image": "https://i.postimg.cc/MH8sxFcR/github.webp",
+    "imageAlt": "GitHub",
     "title": "GitHub",
     "companyName": "GitHub, Inc.",
     "description": "GitHub is the world’s leading platform for version control and collaborative software development. Developers can host code repositories, manage projects, track issues, and work together seamlessly. With features like pull requests, Actions CI/CD, and advanced security scanning, GitHub helps individuals and teams build software efficiently and transparently.",
@@ -56,6 +59,7 @@
   {
     "id": 4,
     "image": "https://i.postimg.cc/hvr0nPRQ/chatGPT.webp",
+    "imageAlt": "ChatGPT",
     "title": "ChatGPT",
     "companyName": "OpenAI",
     "description": "ChatGPT is an advanced AI chatbot designed by OpenAI that assists users with writing, problem-solving, and idea generation. It can answer questions, create content, write code, and even simulate conversation naturally. Powered by cutting-edge language models, ChatGPT helps students, professionals, and creators work smarter and faster in everyday tasks.",
@@ -74,6 +78,7 @@
   {
     "id": 5,
     "image": "https://i.postimg.cc/Y267gcxS/linkedln.webp",
+    "imageAlt": "LinkedIn",
     "title": "LinkedIn",
     "companyName": "LinkedIn Corporation",
     "description": "LinkedIn is the world’s largest professional networking platform where users can connect, share ideas, and explore career opportunities. From creating resumes and showcasing skills to applying for jobs and learning online courses, LinkedIn helps individuals grow their professional identity and reach recruiters globally.",
@@ -92,6 +97,7 @@
   {
     "id": 6,
     "image": "https://i.postimg.cc/SRczbm3H/meet.webp",
+    "imageAlt": "Google Meet",
     "title": "Google Meet",
     "companyName": "Google LLC",
     "description": "Google Meet is a secure and easy-to-use video conferencing platform that lets users host and join virtual meetings from anywhere. With features like screen sharing, captions, and breakout rooms, Meet is perfect for remote work, online classes, and personal calls. Integrated with Google Workspace, it ensures high-quality and reliable communication.",
@@ -110,6 +116,7 @@
   {
     "id": 7,
     "image": "https://i.postimg.cc/TYZHc0qZ/facebook.webp",
+    "imageAlt": "Facebook",
     "title": "Facebook",
     "companyName": "Meta Platforms, Inc.",
     "description": "Facebook connects billions of people worldwide to share moments, photos, and updates. With timelines, groups, and pages, users can express themselves, follow interests, and stay in touch with friends and family. Advanced privacy controls and security settings allow users to manage their experience safely and efficiently.",
@@ -128,6 +135,7 @@
   {
     "id": 8,
     "image": "https://i.postimg.cc/j5gMn4jD/messenger.webp",
+    "imageAlt": "Messenger",
     "title": "Messenger",
     "companyName": "Meta Platforms, Inc.",
     "description": "Messenger is an instant messaging app that allows users to chat, video call, and share files instantly. It offers group chats, fun reactions, stickers, and voice messages, making communication engaging and convenient across all devices.",
@@ -146,6 +154,7 @@
   {
     "id": 9,
     "image": "https://i.postimg.cc/zBbxWRHX/instagram.avif",
+    "imageAlt": "Instagram",
     "title": "Instagram",
     "companyName": "Meta Platforms, Inc.",
     "description": "Instagram is a popular photo and video sharing platform that allows users to express themselves creatively and connect with people worldwide. With stories, reels, and direct messaging, it’s a vibrant space for creators, businesses, and individuals to share moments, promote brands, and explore trends. Advanced editing tools and filters make every post visually stunning.",
@@ -164,6 +173,7 @@
   {
     "id": 10,
     "image": "https://i.postimg.cc/28z4NZjF/whatsapp.webp",
+    "imageAlt": "WhatsApp",
     "title": "WhatsApp",
     "companyName": "Meta Platforms, Inc.",
     "description": "WhatsApp Messenger is a free and secure communication app that enables users to send messages, make calls, and share media instantly. With end-to-end encryption, group chats, and voice notes, WhatsApp keeps conversations private and seamless. Its cross-platform compatibility ensures users can stay connected with family, friends, and colleagues anywhere in the world.",
@@ -182,6 +192,7 @@
   {
     "id": 11,
     "image": "https://i.postimg.cc/cCd8WpW6/freefire.jpg",
+    "imageAlt": "Freefire",
     "title": "Freefire",
     "companyName": "Garena",
     "description": "Freefire is a fast-paced battle royale game where players are dropped on a remote island to fight for survival. With thrilling matches, diverse characters, and a wide range of weapons, Freefire challenges players’ strategy, agility, and teamwork. The game also features events, missions, and customization options to enhance gameplay and keep players engaged.",
@@ -200,6 +211,7 @@
   {
     "id": 12,
     "image": "https://i.postimg.cc/MpgMHMwt/pubg-mobile.jpg",
+    "imageAlt": "Pubg Mobile",
     "title": "Pubg Mobile",
     "companyName": "Tencent Games",
     "description": "PUBG Mobile is an action-packed multiplayer battle royale game where players compete to be the last one standing. With realistic graphics, dynamic environments, and diverse weapons, players must strategize, survive, and eliminate opponents. PUBG Mobile also offers tournaments, team modes, and seasonal events, keeping the gameplay fresh and exciting.",
@@ -218,6 +230,7 @@
   {
     "id": 13,
     "image": "https://i.postimg.cc/LsXpcvwN/bkash.jpg",
+    "imageAlt": "Bkash",
     "title": "Bkash",
     "companyName": "Bkash Ltd.",
     "description": "Bkash is a mobile financial service app that allows users to send and receive money, pay bills, recharge mobiles, and shop online seamlessly. With instant transactions, security features, and a user-friendly interface, Bkash simplifies financial operations for millions, making digital payments accessible to everyone.",
@@ -236,6 +249,7 @@
   {
     "id": 14,
     "image": "https://i.postimg.cc/L5zKtWgx/canva.webp",
+    "imageAlt": "Canva",
     "title": "Canva",
     "companyName": "Canva Pty Ltd",
     "description": "Canva is a graphic design platform that allows users to create stunning visuals with ease. It provides templates for social media posts, presentations, posters, and more. With drag-and-drop tools, stock images, and collaboration features, Canva empowers everyone from beginners to professionals to design like a pro without advanced software knowledge.",
@@ -254,6 +268,7 @@
   {
     "id": 15,
     "image": "https://i.postimg.cc/tJrdMqx2/chrome.webp",
+    "imageAlt": "Chrome",
     "title": "Chrome",
     "companyName": "Google LLC",
     "description": "Google Chrome is a fast, secure, and widely-used web browser. It offers features like tab management, extensions, incognito mode, and synchronization across devices. With automatic updates, high security standards, and easy access to Google services, Chrome ensures a smooth and safe browsing experience.",
@@ -272,6 +287,7 @@
   {
     "id": 16,
     "image": "https://i.postimg.cc/63cC8WYL/daraz.png",
+    "imageAlt": "Daraz",
     "title": "Daraz",
     "companyName": "Daraz Ltd.",
     "description": "Daraz is a leading online shopping platform that offers a wide variety of products ranging from electronics and fashion to groceries and home essentials. With secure payment options, fast delivery, and daily deals, Daraz provides a convenient shopping experience for customers looking for quality products at competitive prices.",
@@ -288,26 +304,28 @@
     ]
   },
   {
-    "id": 17,
-    "image": "https://i.postimg.cc/rF3x0YCh/gmail.webp",
-    "title": "Gmail",
-    "companyName": "Google LLC",
-    "description": "Gmail is a free email service that offers smart inbox management, powerful search capabilities, and integration with Google Workspace apps. Users can send, receive, and organize emails efficiently, with advanced spam filters, labels, and security features ensuring a safe and productive communication experience.",
-    "size": 65,
-    "reviews": 550,
-    "ratingAvg": 4.7,
-    "downloads": 950,
-    "ratings": [
-      { "name": "1 star", "count": 800 },
-      { "name": "2 star", "count": 950 },
-      { "name": "3 star", "count": 1100 },
-      { "name": "4 star", "count": 1600 },
-      { "name": "5 star", "count": 1900 }
-    ]
-  },
-  {
+  "id": 17,
+  "image": "https://i.postimg.cc/rF3x0YCh/gmail.webp",
+  "imageAlt": "Gmail",
+  "title": "Gmail",
+  "companyName": "Google LLC",
+  "description": "Gmail is a free email service that offers smart inbox management, powerful search capabilities, and integration with Google Workspace apps. Users can send, receive, and organize emails efficiently, with advanced spam filters, labels, and security features ensuring a safe and productive communication experience.",
+  "size": 65,
+  "reviews": 550,
+  "ratingAvg": 4.7,
+  "downloads": 950,
+  "ratings": [
+    { "name": "1 star", "count": 800 },
+    { "name": "2 star", "count": 950 },
+    { "name": "3 star", "count": 1100 },
+    { "name": "4 star", "count": 1600 },
+    { "name": "5 star", "count": 1900 }
+  ]
+},
+{
     "id": 18,
     "image": "https://i.postimg.cc/pTWFMNxw/google-translate.webp",
+    "imageAlt": "Google Translate",
     "title": "Google Translate",
     "companyName": "Google LLC",
     "description": "Google Translate is a versatile translation app that instantly converts text, speech, and images between over 100 languages. It supports real-time conversation translation, offline mode, and document translation. Travelers, students, and professionals rely on it to bridge language gaps and communicate effectively across cultures.",
@@ -326,6 +344,7 @@
   {
     "id": 19,
     "image": "https://i.postimg.cc/hPz7B1Wf/telegram.webp",
+    "imageAlt": "Telegram",
     "title": "Telegram",
     "companyName": "Telegram Messenger LLP",
     "description": "Telegram is a cloud-based messaging app that emphasizes speed and security. Users can send messages, make voice and video calls, and share files up to 2GB. With channels, groups, bots, and customizations, Telegram provides a flexible platform for communication, collaboration, and community building.",
@@ -344,6 +363,7 @@
   {
     "id": 20,
     "image": "https://i.postimg.cc/zB2VmVxT/tiktok.webp",
+    "imageAlt": "TikTok",
     "title": "TikTok",
     "companyName": "ByteDance Ltd.",
     "description": "TikTok is a global video-sharing platform where users create, share, and discover short-form videos. It offers music, effects, filters, and editing tools that make content creation fun and interactive. TikTok’s personalized algorithm delivers trending videos to users, making it a hub for entertainment, creativity, and viral content.",
@@ -360,4 +380,3 @@
     ]
   }
 ]
-

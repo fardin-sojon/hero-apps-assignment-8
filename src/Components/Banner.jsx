@@ -26,14 +26,14 @@ const Banner = () => {
           <a
             href="https://play.google.com/store/apps?hl=en"
             target="_blank"
-            className="btn bg-white px-4 py-5"
+            className="btn bg-white px-4 py-5 hover:bg-[#8A53ED] hover:text-white"
           >
             <img className='h-8' src={playStoreIcon} alt="" /> Google Play
           </a>
           <a
             href="https://www.apple.com/app-store/"
             target="_blank"
-            className="btn bg-white px-6 py-5"
+            className="btn bg-white px-6 py-5 hover:bg-[#8A53ED] hover:text-white"
           >
             <img className='h-8' src={appStoreIcon} alt="" /> App Store
           </a>
@@ -53,12 +53,12 @@ const Banner = () => {
           <div className="space-y-1">
             <p>Total Reviews</p>
             <h3 className="text-5xl font-bold">906k</h3>
-            <p>21% more than last month</p>
+            <p>46% more than last month</p>
           </div>
           <div className="space-y-1">
             <p>Active Apps</p>
             <h3 className="text-5xl font-bold">130+</h3>
-            <p>21% more than last month</p>
+            <p>31 more will Launch</p>
           </div>
         </div>
       </div>
