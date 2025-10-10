@@ -5,7 +5,8 @@ import { Link, NavLink } from "react-router";
 
 const Navber = () => {
   return (
-    <div className="bg-white shadow-sm">
+    <div className="">
+      <div className="bg-white shadow-sm fixed w-full z-1">
       <div className="navbar container mx-auto">
         <div className="navbar-start">
           <div className="dropdown">
@@ -67,6 +68,7 @@ const Navber = () => {
           </a>
         </div>
       </div>
+    </div>
     </div>
   );
 };

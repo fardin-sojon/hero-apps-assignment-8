@@ -27,16 +27,15 @@ const Apps = () => {
 
       setFilteredApps(result);
       setSearchLoading(false);
-    }, 500);
+    }, 1000);
 
     return () => clearTimeout(timeout);
   }, [search, apps]);
 
   if (loading) return <Loading2 />;
-  if (!apps) return <NotFound />;
 
   return (
-    <div className="bg-gray-100 min-h-screen">
+    <div className="bg-gray-100 min-h-screen mt-15">
       <div className="container mx-auto">
         <div className="text-center">
           <h2 className="text-3xl font-bold pt-8">Our All Application</h2>
