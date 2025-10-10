@@ -12,6 +12,7 @@ import NotFound from "../Components/NotFound";
 
 const AppDetails = () => {
   const { id } = useParams();
+  console.log(id);
 
   
   const { apps,loading } = useAppsData();
@@ -42,14 +43,14 @@ const haldleInstallApp = () => {
   const isDuplicate = existingList.some((a) => a?.id === app.id);
   if (isDuplicate) {
     setIsInstall(true);
-    return toast.warning("This App is Already Installed");
+    return toast.warning(`${app.title} is Already Installed!⚠️`);
   }
 
   const updatedAppList = [...existingList, app];
   localStorage.setItem("install", JSON.stringify(updatedAppList));
 
   setIsInstall(true);
-  toast.success(`${app.title} App is Installed`);
+  toast.success(`${app.title}⚡has been successfully installed!🎉`);
 };
 
   return (

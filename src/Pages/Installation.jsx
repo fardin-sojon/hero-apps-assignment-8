@@ -7,8 +7,12 @@ import Loading2 from "../Loading/Loading2";
 
 const Installation = () => {
   const [installApp, setInstallApp] = useState([]);
+
+  console.log(installApp);
+
   const { apps,loading} = useAppsData();
   console.log(apps);
+
 
   const [sortOrder, setSortOrder] = useState("none");
 
@@ -32,8 +36,10 @@ const Installation = () => {
 
     let updatedAppList = existingList.filter(unstall=> unstall.id !== id)
 
+    let unstallApp = installApp.find(install=>install.id = id)
+
     if(updatedAppList){
-      toast(`Unstalled successfully!`)
+      toast.success(`${unstallApp.title}⚡is Unstalled successfully!`)
     }
     setInstallApp(updatedAppList)
 
@@ -96,7 +102,7 @@ const Installation = () => {
                 </div>
               </div>
               <div>
-                <button onClick={() => handleRemove(install.id)} className="btn bg-[#00D390] px-4 py-2 rounded-md text-white">
+                <button onClick={() => handleRemove(install.id)} className="btn bg-green-500 px-4 py-2 rounded-md text-white">
                   Unstall
                 </button>
               </div>
