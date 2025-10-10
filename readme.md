@@ -1,89 +1,96 @@
-# React
 
-# Mobile & Web Apps Dataset
+# 🧩 App Name: Hero.IO - Your Smart App Store
 
-This repository contains a dataset of 20 popular mobile and web applications with details like app name, description, size, reviews, rating, downloads, and rating distribution. This dataset can be used for learning, demonstration, and projects like charts, analytics, or app catalogs.
+## 📖 Description
+**Hero.IO** is a modern and responsive web application that lets users explore, search, and install different apps.  
+It acts as a demo **App Store UI**, displaying app details, reviews, ratings, and installation features.
+
+### Features
+- Display Top-Rated Apps
+- Live Search Functionality
+- Responsive Review Chart (Recharts)
+- LocalStorage-Based Installation & Uninstallation
+- Toast Notifications (Install/Uninstall)
+- Sorting by Downloads (High-Low / Low-High)
+- Fully Responsive Layout
+- Custom 404 Page for Invalid Routes
 
 ---
 
-## Apps List
+## ⚙️ Technologies Used
 
-### 1. Programming Hero
-**Description:** An interactive learning app designed to make coding fun and easy with project-based lessons, quizzes, and gamified environment.  
-**Technologies:** JavaScript, Python, HTML, CSS
+| Category | Tools / Libraries |
+|-----------|------------------|
+| **Frontend** | React.js (Vite) |
+| **Styling** | Tailwind CSS |
+| **Routing** | React Router |
+| **Charts** | Recharts |
+| **Toast Notifications** | React-Toastify |
+| **State Management** | React useState, useEffect |
+| **Data Storage** | LocalStorage |
+| **Deployment** | Netlify |
 
-### 2. VS Code
-**Description:** A lightweight yet powerful code editor with multi-language support, Git integration, debugging tools, and extensive extensions.  
-**Technologies:** TypeScript, Electron, Node.js
+---
 
-### 3. GitHub
-**Description:** The world’s leading platform for version control and collaborative software development.  
-**Technologies:** Git, Ruby on Rails, JavaScript
+## 📱 Pages Overview
 
-### 4. ChatGPT
-**Description:** An AI chatbot designed to assist users with writing, coding, and idea generation using advanced language models.  
-**Technologies:** Python, OpenAI GPT, APIs
+1. **🏠 Home Page**
+   - Banner with App Store / Play Store buttons
+   - States Cards Section
+   - Top Apps Section (8 Apps)
+   - “Show All” button navigates to All Apps Page
 
-### 5. LinkedIn
-**Description:** Professional networking platform to connect, share ideas, showcase skills, and explore career opportunities.  
-**Technologies:** Java, React, Node.js
+2. **📋 All Apps Page**
+   - Live Search + Total App Count
+   - Filtered results (Case-insensitive)
+   - “No App Found” message for unmatched search
+   - Click to view App Details
 
-### 6. Google Meet
-**Description:** Secure video conferencing platform with features like screen sharing, captions, and breakout rooms.  
-**Technologies:** JavaScript, WebRTC, Google Cloud
+3. **📊 App Details Page**
+   - Full App Information
+   - Install Button (toast + disable after click)
+   - Review Chart (Recharts)
+   - Description Section
 
-### 7. Facebook
-**Description:** Social media platform connecting billions globally to share moments, photos, and updates.  
-**Technologies:** React, PHP, Hack
+4. **📥 My Installation Page**
+   - Installed Apps displayed from localStorage
+   - Uninstall Button + Toast Notification
+   - Sort Dropdown (Downloads High-Low / Low-High)
 
-### 8. Messenger
-**Description:** Instant messaging app with chat, video call, stickers, and file sharing.  
-**Technologies:** JavaScript, React Native, PHP
+5. **⚠️ Error Page**
+   - Custom 404 Page for invalid routes
 
-### 9. Instagram
-**Description:** Photo and video sharing platform with stories, reels, direct messaging, and editing tools.  
-**Technologies:** Python, React Native, Django
+---
 
-### 10. WhatsApp
-**Description:** Secure communication app with end-to-end encryption, messaging, voice/video calls, and media sharing.  
-**Technologies:** Erlang, Java, WebRTC
+## 🧠 LocalStorage Features
+- When an app is installed → it’s saved in localStorage.  
+- Installed apps are shown in “My Installation” page.  
+- If already installed → button stays disabled (“Installed”).  
+- Uninstall removes from both UI and localStorage.  
 
-### 11. Free Fire
-**Description:** Fast-paced battle royale game where players fight for survival on a remote island.  
-**Technologies:** Unity, C#
+---
 
-### 12. PUBG Mobile
-**Description:** Action-packed multiplayer battle royale game with realistic graphics and competitive gameplay.  
-**Technologies:** Unreal Engine, C++
+## 🚀 Deployment
+- Fully deployed using **Netlify**  
+- Run `npm run build` for production build  
+- Routing handled properly to prevent 404 on reload
 
-### 13. bKash
-**Description:** Mobile financial service for sending/receiving money, bill payments, and mobile recharge in Bangladesh.  
-**Technologies:** Java, Kotlin, PHP
+---
 
-### 14. Canva
-**Description:** Graphic design platform with drag-and-drop interface, templates, and collaboration tools.  
-**Technologies:** React, Node.js, TypeScript
+## 🧱 Commit Examples
+1. feat: create project structure and basic layout
+2. add: header, footer and home page UI
+3. feat: all apps page with live search
+4. feat: app details page with chart and toast
+5. fix: responsive issues and deploy to netlify
 
-### 15. Google Chrome
-**Description:** Fast and secure web browser with tab management, extensions, and synchronization across devices.  
-**Technologies:** C++, JavaScript, Blink Engine
+---
 
-### 16. Daraz
-**Description:** Leading e-commerce platform in South Asia offering a variety of products with secure payments.  
-**Technologies:** PHP, React, MySQL
+## 👨‍💻 Developer
+**Author:** Md. Fardin Rahman Sojon  
+**GitHub:** [https://github.com/fardin-sojon](https://github.com/fardin-sojon)
 
-### 17. Gmail
-**Description:** Free email service with smart inbox management, spam filters, and integration with Google Workspace.  
-**Technologies:** Java, JavaScript, Google Cloud
+## 
+- [🌐 **Live Link**](https://hero-apps-assignment-8.netlify.app/) 
 
-### 18. Google Translate
-**Description:** Translation app supporting 100+ languages, text/speech/image translation, offline mode.  
-**Technologies:** Python, TensorFlow, Google Cloud
-
-### 19. Telegram
-**Description:** Cloud-based messaging app emphasizing speed, privacy, and large file sharing.  
-**Technologies:** C++, Java, MTProto
-
-### 20. TikTok
-**Description:** Short video platform with music, effects, and AI-powered content discovery.  
-**Technologies:** Python, Java, React Native
+# Let's Code and Achieve your Dream 🎯

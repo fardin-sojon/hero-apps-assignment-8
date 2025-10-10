@@ -1,6 +1,6 @@
 import React from "react";
 import errerImg from "../assets/error-404.png";
-import { Link, useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 
 const Error404 = () => {
 

@@ -5,7 +5,6 @@ import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
 import Error404 from "../Pages/Error404";
 import AppDetails from "../Pages/AppDetails";
-import NotFound from "../Components/NotFound";
 
 
 
@@ -14,6 +13,7 @@ export const router = createBrowserRouter([
   {
     path: '/',
     Component: RootLayout,
+    errorElement: <Error404></Error404>,
     children: [
       {
         index:true,

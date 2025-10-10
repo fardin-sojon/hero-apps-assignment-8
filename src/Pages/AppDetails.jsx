@@ -89,7 +89,7 @@ const haldleInstallApp = () => {
       disabled={isInstall}
       className={`btn mt-5 ${
         isInstall
-          ? "bg-gray-200 cursor-not-allowed"
+          ? "bg-green-500 cursor-not-allowed"
           : "bg-green-500 text-white hover:bg-green-600"
       }`}
     >
@@ -115,7 +115,7 @@ const haldleInstallApp = () => {
     <YAxis dataKey="name" type="category" width={100} />
     <Tooltip />
     <Legend />
-    <Bar dataKey="count" fill="#ff8811" />
+    <Bar barSize={30} dataKey="count" fill="#ff8811" />
   </BarChart>
 </ResponsiveContainer>
 

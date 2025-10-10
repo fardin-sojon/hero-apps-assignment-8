@@ -7,7 +7,7 @@ const NotFound = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="">
+    <div>
       <div className="text-center mt-10">
         <img className="inline mb-4" src={notFoundImage} alt="" />
         <h2 className="text-3xl font-bold">OPPS!! APP NOT FOUND</h2>

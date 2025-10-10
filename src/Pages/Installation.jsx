@@ -7,11 +7,10 @@ import Loading2 from "../Loading/Loading2";
 
 const Installation = () => {
   const [installApp, setInstallApp] = useState([]);
+  // console.log(installApp);
 
-  console.log(installApp);
-
-  const { apps,loading} = useAppsData();
-  console.log(apps);
+  const {loading} = useAppsData();
+  // console.log(apps);
 
 
   const [sortOrder, setSortOrder] = useState("none");
