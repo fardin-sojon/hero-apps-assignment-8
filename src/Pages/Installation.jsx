@@ -72,7 +72,9 @@ const Installation = () => {
           </label>
         </div>
         <div className="space-y-3 my-3">
-          {sortedItem.map((install) => (
+          {
+            sortedItem.length === 0 ? <p className="text-center mt-10">You have no installed apps yet.</p> :
+            sortedItem.map((install) => (
             <div
               key={install.id}
               className="flex items-center justify-between bg-white space-y-3 p-3 rounded-md mb-2"
@@ -106,7 +108,8 @@ const Installation = () => {
                 </button>
               </div>
             </div>
-          ))}
+          ))
+          }
         </div>
       </div>
         </div>
