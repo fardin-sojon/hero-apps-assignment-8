@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "image": "https://i.postimg.cc/s2yb91Dr/programming-hero.jpg",
+    "image": "https://i.ibb.co.com/Y7VWkfwJ/programming-hero.jpg",
     "imageAlt": "Programming Hero",
     "title": "Programming Hero",
     "companyName": "Programming Hero Ltd.",
@@ -20,7 +20,7 @@
   },
   {
     "id": 2,
-    "image": "https://i.postimg.cc/rF1BdSMM/vs-code.webp",
+    "image": "https://i.ibb.co.com/Myypn33f/vs-code.webp",
     "imageAlt": "VS Code",
     "title": "VS Code",
     "companyName": "Microsoft Corporation",
@@ -39,7 +39,7 @@
   },
   {
     "id": 3,
-    "image": "https://i.postimg.cc/MH8sxFcR/github.webp",
+    "image": "https://i.ibb.co.com/1JtsFtHz/github.webp",
     "imageAlt": "GitHub",
     "title": "GitHub",
     "companyName": "GitHub, Inc.",
@@ -58,7 +58,7 @@
   },
   {
     "id": 4,
-    "image": "https://i.postimg.cc/hvr0nPRQ/chatGPT.webp",
+    "image": "https://i.ibb.co.com/sJVsm7pv/chat-gpt.webp",
     "imageAlt": "ChatGPT",
     "title": "ChatGPT",
     "companyName": "OpenAI",
@@ -77,7 +77,7 @@
   },
   {
     "id": 5,
-    "image": "https://i.postimg.cc/Y267gcxS/linkedln.webp",
+    "image": "https://i.ibb.co.com/JWKNgvNs/linkedln.webp",
     "imageAlt": "LinkedIn",
     "title": "LinkedIn",
     "companyName": "LinkedIn Corporation",
@@ -96,7 +96,7 @@
   },
   {
     "id": 6,
-    "image": "https://i.postimg.cc/SRczbm3H/meet.webp",
+    "image": "https://i.ibb.co.com/G3CfHsy0/google-meet.png",
     "imageAlt": "Google Meet",
     "title": "Google Meet",
     "companyName": "Google LLC",
@@ -115,7 +115,7 @@
   },
   {
     "id": 7,
-    "image": "https://i.postimg.cc/TYZHc0qZ/facebook.webp",
+    "image": "https://i.ibb.co.com/B2QfT8k3/facebook-logo.png",
     "imageAlt": "Facebook",
     "title": "Facebook",
     "companyName": "Meta Platforms, Inc.",
@@ -134,7 +134,7 @@
   },
   {
     "id": 8,
-    "image": "https://i.postimg.cc/j5gMn4jD/messenger.webp",
+    "image": "https://i.ibb.co.com/gMLb75B7/messenger-logo.png",
     "imageAlt": "Messenger",
     "title": "Messenger",
     "companyName": "Meta Platforms, Inc.",
@@ -153,7 +153,7 @@
   },
   {
     "id": 9,
-    "image": "https://i.postimg.cc/zBbxWRHX/instagram.avif",
+    "image": "https://i.ibb.co.com/pvTjFs96/instragram.png",
     "imageAlt": "Instagram",
     "title": "Instagram",
     "companyName": "Meta Platforms, Inc.",
@@ -172,7 +172,7 @@
   },
   {
     "id": 10,
-    "image": "https://i.postimg.cc/28z4NZjF/whatsapp.webp",
+    "image": "https://i.ibb.co.com/FLnh1KrW/whatsapp.png",
     "imageAlt": "WhatsApp",
     "title": "WhatsApp",
     "companyName": "Meta Platforms, Inc.",
@@ -191,7 +191,7 @@
   },
   {
     "id": 11,
-    "image": "https://i.postimg.cc/cCd8WpW6/freefire.jpg",
+    "image": "https://i.ibb.co.com/rGhjs9V2/freefire.jpg",
     "imageAlt": "Freefire",
     "title": "Freefire",
     "companyName": "Garena",
@@ -210,7 +210,7 @@
   },
   {
     "id": 12,
-    "image": "https://i.postimg.cc/MpgMHMwt/pubg-mobile.jpg",
+    "image": "https://i.ibb.co.com/Z648G9KL/pubg-mobile.jpg",
     "imageAlt": "Pubg Mobile",
     "title": "Pubg Mobile",
     "companyName": "Tencent Games",
@@ -229,7 +229,7 @@
   },
   {
     "id": 13,
-    "image": "https://i.postimg.cc/LsXpcvwN/bkash.jpg",
+    "image": "https://i.ibb.co.com/cXZRhv3N/bkash.jpg",
     "imageAlt": "Bkash",
     "title": "Bkash",
     "companyName": "Bkash Ltd.",
@@ -248,7 +248,7 @@
   },
   {
     "id": 14,
-    "image": "https://i.postimg.cc/L5zKtWgx/canva.webp",
+    "image": "https://i.ibb.co.com/Nn6YbncJ/canva-logo.jpg",
     "imageAlt": "Canva",
     "title": "Canva",
     "companyName": "Canva Pty Ltd",
@@ -267,7 +267,7 @@
   },
   {
     "id": 15,
-    "image": "https://i.postimg.cc/tJrdMqx2/chrome.webp",
+    "image": "https://i.ibb.co.com/Txz4fMhR/chrome.webp",
     "imageAlt": "Chrome",
     "title": "Chrome",
     "companyName": "Google LLC",
@@ -286,7 +286,7 @@
   },
   {
     "id": 16,
-    "image": "https://i.postimg.cc/63cC8WYL/daraz.png",
+    "image": "https://i.ibb.co.com/XxBJMgNF/daraz.png",
     "imageAlt": "Daraz",
     "title": "Daraz",
     "companyName": "Daraz Ltd.",
@@ -305,7 +305,7 @@
   },
   {
   "id": 17,
-  "image": "https://i.postimg.cc/rF3x0YCh/gmail.webp",
+  "image": "https://i.ibb.co.com/bgDPjXn0/gmail-logo.png",
   "imageAlt": "Gmail",
   "title": "Gmail",
   "companyName": "Google LLC",
@@ -324,7 +324,7 @@
 },
 {
     "id": 18,
-    "image": "https://i.postimg.cc/pTWFMNxw/google-translate.webp",
+    "image": "https://i.ibb.co.com/WWvrNjhF/google-translate.webp",
     "imageAlt": "Google Translate",
     "title": "Google Translate",
     "companyName": "Google LLC",
@@ -343,7 +343,7 @@
   },
   {
     "id": 19,
-    "image": "https://i.postimg.cc/hPz7B1Wf/telegram.webp",
+    "image": "https://i.ibb.co.com/bg0X9gDX/Telegram-logo.png",
     "imageAlt": "Telegram",
     "title": "Telegram",
     "companyName": "Telegram Messenger LLP",
@@ -362,7 +362,7 @@
   },
   {
     "id": 20,
-    "image": "https://i.postimg.cc/zB2VmVxT/tiktok.webp",
+    "image": "https://i.ibb.co.com/pvw3b3bn/tiktok.webp",
     "imageAlt": "TikTok",
     "title": "TikTok",
     "companyName": "ByteDance Ltd.",
